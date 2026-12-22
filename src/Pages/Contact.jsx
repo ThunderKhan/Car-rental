@@ -13,23 +13,21 @@ function Contact() {
             <div className="contact-div__text">
               <h2>Need additional information?</h2>
               <p>
-                A multifaceted professional skilled in multiple fields of
-                research, development as well as a learning specialist. Over 15
-                years of experience.
+                Planning a trip around Kuching? Explore our sample enquiry form. This is a fictional service and messages are not sent.
               </p>
               <a href="/">
-                <IconPhone /> &nbsp; (123) 456-7869
+                <IconPhone /> &nbsp; Demo enquiries only
               </a>
               <a href="/">
-                <IconMail /> &nbsp; carrental@carmail.com
+                <IconMail /> &nbsp; hello@kuchingdrive.example
               </a>
               <a href="/">
                 <IconLocation />
-                &nbsp; Belgrade, Serbia
+                &nbsp; Kuching, Sarawak, Malaysia
               </a>
             </div>
             <div className="contact-div__form">
-              <form>
+              <form onSubmit={(e) => { e.preventDefault(); window.alert('Demo only — no message sent.'); }}>
                 <label>
                   Full Name <b>*</b>
                 </label>
@@ -60,7 +58,7 @@ function Contact() {
               <h2>Book a car by getting in touch with us</h2>
               <span>
                 <IconPhone width={40} height={40} />
-                <h3>(123) 456-7869</h3>
+                <h3>Demo enquiries only</h3>
               </span>
             </div>
           </div>

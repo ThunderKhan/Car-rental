@@ -38,13 +38,12 @@ function Hero() {
           <img className="bg-shape" src={BgShape} alt="bg-shape" />
           <div className="hero-content">
             <div className="hero-content__text">
-              <h4>Plan your trip now</h4>
+              <h4>Explore Sarawak at your own pace</h4>
               <h1>
-                Save <span>big</span> with our car rental
+                Discover <span>Sarawak</span> on your terms
               </h1>
               <p>
-                Rent the car of your dreams. Unbeatable prices, unlimited miles,
-                flexible pick-up options and much more.
+                Explore Kuching, Damai and beyond with flexible car hire, transparent daily rates in RM and convenient airport pickup.
               </p>
               <div className="hero-content__text__btns">
                 <Link

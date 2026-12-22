@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import Logo from "../images/logo/logo.png";
 import { useState } from "react";
 import { IconMenu2, IconX } from "@tabler/icons-react";
 
@@ -57,7 +56,7 @@ function Navbar() {
         <div className="navbar">
           <div className="navbar__img">
             <Link to="/" onClick={() => window.scrollTo(0, 0)}>
-              <img src={Logo} alt="logo-img" />
+              <span style={{fontSize:"24px",fontWeight:700,color:"#010103",whiteSpace:"nowrap"}}>Kuching<span style={{color:"#ff4d30"}}>Drive</span></span>
             </Link>
           </div>
           <ul className="navbar__links">
@@ -98,11 +97,11 @@ function Navbar() {
             </li>
           </ul>
           <div className="navbar__buttons">
-            <Link className="navbar__buttons__sign-in" to="/">
-              Sign In
+            <Link className="navbar__buttons__sign-in" to="/contact">
+              Contact
             </Link>
-            <Link className="navbar__buttons__register" to="/">
-              Register
+            <Link className="navbar__buttons__register" to="/" onClick={() => setTimeout(() => document.getElementById("booking-section")?.scrollIntoView({behavior:"smooth"}), 100)}>
+              Rent a car
             </Link>
           </div>
 

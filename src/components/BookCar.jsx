@@ -72,7 +72,7 @@ function BookCar() {
       dropOff === "" ||
       pickTime === "" ||
       dropTime === "" ||
-      carType === ""
+      carType === "" || dropTime < pickTime
     ) {
       errorMsg.style.display = "flex";
     } else {
@@ -172,7 +172,7 @@ function BookCar() {
               </p>
 
               <p className="booking-done">
-                Check your email to confirm an order.{" "}
+                Demo reservation complete. No booking or email was sent.{" "}
                 <IconX width={20} height={20} onClick={hideMessage} />
               </p>
 
@@ -183,7 +183,7 @@ function BookCar() {
                     Type <b>*</b>
                   </label>
                   <select value={carType} onChange={handleCar}>
-                    <option>Select your car type</option>
+                    <option value="">Select your car type</option>
                     <option value="Audi A1 S-Line">Audi A1 S-Line</option>
                     <option value="VW Golf 6">VW Golf 6</option>
                     <option value="Toyota Camry">Toyota Camry</option>
@@ -201,27 +201,27 @@ function BookCar() {
                     <b>*</b>
                   </label>
                   <select value={pickUp} onChange={handlePick}>
-                    <option>Select pick up location</option>
-                    <option>Belgrade</option>
-                    <option>Novi Sad</option>
-                    <option>Nis</option>
-                    <option>Kragujevac</option>
-                    <option>Subotica</option>
+                    <option value="">Select pick up location</option>
+                    <option>Kuching International Airport</option>
+                    <option>Kuching Waterfront</option>
+                    <option>Padungan</option>
+                    <option>Petra Jaya</option>
+                    <option>Damai</option>
                   </select>
                 </div>
 
                 <div className="box-form__car-type">
                   <label>
-                    <IconMapPinFilled className="input-icon" /> &nbsp; Drop-of{" "}
+                    <IconMapPinFilled className="input-icon" /> &nbsp; Drop-off{" "}
                     <b>*</b>
                   </label>
                   <select value={dropOff} onChange={handleDrop}>
-                    <option>Select drop off location</option>
-                    <option>Novi Sad</option>
-                    <option>Belgrade</option>
-                    <option>Nis</option>
-                    <option>Kragujevac</option>
-                    <option>Subotica</option>
+                    <option value="">Select drop off location</option>
+                    <option>Kuching Waterfront</option>
+                    <option>Kuching International Airport</option>
+                    <option>Padungan</option>
+                    <option>Petra Jaya</option>
+                    <option>Damai</option>
                   </select>
                 </div>
 
@@ -240,7 +240,7 @@ function BookCar() {
 
                 <div className="box-form__car-time">
                   <label htmlFor="droptime">
-                    <IconCalendarEvent className="input-icon" /> &nbsp; Drop-of{" "}
+                    <IconCalendarEvent className="input-icon" /> &nbsp; Drop-off{" "}
                     <b>*</b>
                   </label>
                   <input
@@ -271,12 +271,10 @@ function BookCar() {
         {/* message */}
         <div className="booking-modal__message">
           <h4>
-            <IconInfoCircleFilled /> Upon completing this reservation enquiry,
-            you will receive:
+            <IconInfoCircleFilled /> This is a demonstration reservation.
           </h4>
           <p>
-            Your rental voucher to produce on arrival at the rental desk and a
-            toll-free customer support number.
+            Use sample details only. No personal information is transmitted and no vehicle is reserved.
           </p>
         </div>
         {/* car info */}
@@ -438,13 +436,13 @@ function BookCar() {
 
               <span>
                 <label>
-                  Zip Code <b>*</b>
+                  Postcode <b>*</b>
                 </label>
                 <input
                   value={zipcode}
                   onChange={handleZip}
                   type="text"
-                  placeholder="Enter your zip code"
+                  placeholder="Enter your postcode"
                 ></input>
                 <p className="error-modal ">This field is required.</p>
               </span>
@@ -456,7 +454,7 @@ function BookCar() {
             </span>
 
             <div className="reserve-button">
-              <button onClick={confirmBooking}>Reserve Now</button>
+              <button onClick={confirmBooking}>Complete demo reservation</button>
             </div>
           </form>
         </div>

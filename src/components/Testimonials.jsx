@@ -9,8 +9,8 @@ function Testimonials() {
         <div className="container">
           <div className="testimonials-content">
             <div className="testimonials-content__title">
-              <h4>Reviewed by People</h4>
-              <h2>Client's Testimonials</h2>
+              <h4>Illustrative reviews</h4>
+              <h2>Sample customer experiences</h2>
               <p>
                 Discover the positive impact we've made on the our clients by
                 reading through their testimonials. Our clients have experienced
@@ -33,8 +33,8 @@ function Testimonials() {
                   <div className="all-testimonials__box__name__profile">
                     <img src={Img2} alt="user_img" />
                     <span>
-                      <h4>Parry Hotter</h4>
-                      <p>Belgrade</p>
+                      <h4>Sample customer A</h4>
+                      <p>Kuching</p>
                     </span>
                   </div>
                 </div>
@@ -52,8 +52,8 @@ function Testimonials() {
                   <div className="all-testimonials__box__name__profile">
                     <img src={Img3} alt="user_img" />
                     <span>
-                      <h4>Ron Rizzly</h4>
-                      <p>Novi Sad</p>
+                      <h4>Sample customer B</h4>
+                      <p>Petra Jaya</p>
                     </span>
                   </div>
                 </div>

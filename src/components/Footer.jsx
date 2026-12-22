@@ -8,25 +8,24 @@ function Footer() {
           <div className="footer-content">
             <ul className="footer-content__1">
               <li>
-                <span>CAR</span> Rental
+                <span>Kuching</span> Drive
               </li>
               <li>
-                We offers a big range of vehicles for all your driving needs. We
-                have the perfect car to meet your needs.
+                Fictional car rental concept based in Kuching, Sarawak. Demo only — no actual bookings.
               </li>
               <li>
-                <a href="tel:123456789">
-                  <IconPhoneCall /> &nbsp; (123) -456-789
+                <a href="/contact">
+                  <IconPhoneCall /> &nbsp; Demo enquiries only
                 </a>
               </li>
 
               <li>
                 <a
                   href="mailto: 
-                carrental@gmail.com"
+                hello@kuchingdrive.example"
                 >
                   <IconMail />
-                  &nbsp; carrental@gmail.com
+                  &nbsp; hello@kuchingdrive.example
                 </a>
               </li>
 
@@ -45,7 +44,7 @@ function Footer() {
             <ul className="footer-content__2">
               <li>Company</li>
               <li>
-                <a href="#home">New York</a>
+                <a href="#home">Kuching, Sarawak</a>
               </li>
               <li>
                 <a href="#home">Careers</a>
@@ -77,7 +76,7 @@ function Footer() {
                 <input type="email" placeholder="Enter Email Address"></input>
               </li>
               <li>
-                <button className="submit-email">Submit</button>
+                <button className="submit-email" onClick={() => window.alert("Demo only — no subscription created.")}>Submit</button>
               </li>
             </ul>
           </div>
