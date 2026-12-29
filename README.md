@@ -155,6 +155,6 @@ This project is [MIT](./MIT.md) licensed.
 <p><a href="https://docs.google.com/document/d/1yuumaJ9s5RIagks_TxE0bHMWH-H5CoHQNI-VQdzQArU/edit?usp=sharing">Documentation link</a></p>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-## Client demo redesign (Mile)
+## Client demo redesign (Urban Wheels)
 
-The `feat/client-demo-redesign` branch is a visual concept using a provisional brand, the original six sample vehicles, and generated original campaign photography. Run `npm ci`, then `npm start`. The booking flow calculates a local daily-rate estimate from the selected dates and lets a demo driver review and confirm it. It does **not** query real inventory, charge money, send email, create a server booking, or store driver information. Replace the provisional branding, example locations, prices, and demo confirmation integration with client-approved details before any production launch.
+The `feat/client-demo-redesign` branch is a visual concept using Urban Wheels branding, the original six sample vehicles, and generated original campaign photography. Run `npm ci`, then `npm start`. The booking flow calculates a local daily-rate estimate from the selected dates and lets a demo driver review and confirm it. It does **not** query real inventory, charge money, send email, create a server booking, or store driver information. Replace the example locations, prices, and demo confirmation integration with client-approved details before any production launch.

@@ -13,14 +13,14 @@ const faq = [
 ];
 const navItems = [["/", "Home"], ["/models", "Our fleet"], ["/about", "How it works"], ["/contact", "Help"]];
 function Mark() {
-  return <span className="brand"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="currentColor"/><path d="M9 29 18 13h7l-9 16ZM23 29l9-16h-6l-9 16Z" fill="#d5ed88"/><path d="M21 20h5" stroke="#fff" strokeWidth="2" strokeLinecap="round"/></svg><span>mile<span className="brand-dot">.</span></span></span>;
+  return <span className="brand"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="currentColor"/><path d="M9 29 18 13h7l-9 16ZM23 29l9-16h-6l-9 16Z" fill="#d5ed88"/><path d="M21 20h5" stroke="#fff" strokeWidth="2" strokeLinecap="round"/></svg><span>urban<span className="brand-dot">.</span> wheels</span></span>;
 }
 function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
   useEffect(() => setOpen(false), [location.pathname]);
   return <header className="site-header"><div className="wrap header-inner">
-    <Link className="brand-link" to="/" aria-label="Mile rental home"><Mark /></Link>
+    <Link className="brand-link" to="/" aria-label="Urban Wheels rental home"><Mark /></Link>
     <nav aria-label="Main navigation" className={open ? "navlinks open" : "navlinks"}>{navItems.map(([to,label])=><NavLink key={to} end={to==="/"} to={to}>{label}</NavLink>)}</nav>
     <Link className="button header-cta" to="/models">Find a car <IconArrowUpRight size={17}/></Link>
     <button className="menu-toggle" aria-label={open?"Close menu":"Open menu"} aria-expanded={open} onClick={()=>setOpen(!open)}>{open?<IconX/>:<IconMenu2/>}</button>
@@ -90,9 +90,9 @@ function Booking({car,trip,setTrip,clear}) {
   </section><aside className="booking-summary"><img src={car.picture} alt={car.name}/><div className="summary-content"><p className="eyebrow">{car.category} · {car.transmission}</p><h2>{car.name}</h2><dl><div><dt>Pickup</dt><dd>{trip.pickup}<br/>{prettyDate(trip.start)} · {trip.time}</dd></div><div><dt>Return</dt><dd>{trip.dropoff}<br/>{prettyDate(trip.end)} · {trip.returnTime}</dd></div><div><dt>Daily rate</dt><dd>{money(car.price)}</dd></div><div><dt>Rental period</dt><dd>{valid?days+" days":"Invalid dates"}</dd></div><div className="summary-total"><dt>Estimated total</dt><dd>{valid?money(car.price*days):"—"}</dd></div></dl><small>Taxes, insurance and fees are not included in the demo estimate.</small></div></aside></div></>}
   </div></main>;
 }
-function About() {return <main className="inner-page" id="main"><div className="wrap"><p className="eyebrow">ABOUT MILE</p><h1>Less friction.<br/>More freedom<span>.</span></h1><p className="lede">A concept for a modern car-rental experience, designed around choosing and booking a vehicle at your own pace.</p></div><Process/><FAQ/></main>;}
+function About() {return <main className="inner-page" id="main"><div className="wrap"><p className="eyebrow">ABOUT URBAN WHEELS</p><h1>Less friction.<br/>More freedom<span>.</span></h1><p className="lede">A concept for a modern car-rental experience, designed around choosing and booking a vehicle at your own pace.</p></div><Process/><FAQ/></main>;}
 function Help(){return <main id="main" className="inner-page"><div className="wrap"><p className="eyebrow">HERE TO HELP</p><h1>Let's get you moving<span>.</span></h1><p className="lede">Explore our sample pickup locations and common reservation questions. Real contact details can be configured for the rental business before launch.</p><div className="location-grid">{locations.map(l=><article key={l}><IconMapPin size={24}/><strong>{l}</strong><span>Sample rental location</span></article>)}</div></div><FAQ/></main>;}
-function Footer(){return <footer><div className="wrap footer-main"><div><Link to="/" aria-label="Mile home"><Mark/></Link><p>Make the journey yours.</p></div><div><p className="footer-label">EXPLORE</p>{navItems.slice(1).map(([to,label])=><Link key={to} to={to}>{label}</Link>)}</div><div><p className="footer-label">RENTAL DEMO</p><p>Sample vehicles and rates.<br/>No live reservations or payments.</p></div></div><div className="wrap footer-bottom"><span>Mile · Client demonstration</span><span>Designed for the journey.</span></div></footer>;}
+function Footer(){return <footer><div className="wrap footer-main"><div><Link to="/" aria-label="Urban Wheels home"><Mark/></Link><p>Make the journey yours.</p></div><div><p className="footer-label">EXPLORE</p>{navItems.slice(1).map(([to,label])=><Link key={to} to={to}>{label}</Link>)}</div><div><p className="footer-label">RENTAL DEMO</p><p>Sample vehicles and rates.<br/>No live reservations or payments.</p></div></div><div className="wrap footer-bottom"><span>Urban Wheels · Client demonstration</span><span>Designed for the journey.</span></div></footer>;}
 function App() {
   const [trip,setTrip]=useState(defaultTrip),[car,setCar]=useState(null);
   const navigate=useNavigate(),location=useLocation();

@@ -1,0 +1,13 @@
+{
+  "framework": "create-react-app",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
+  "rewrites": [
+    { "source": "/models", "destination": "/index.html" },
+    { "source": "/reserve", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" },
+    { "source": "/team", "destination": "/index.html" },
+    { "source": "/testimonials", "destination": "/index.html" }
+  ]
+}
